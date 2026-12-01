@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101b17">
-  <meta name="description" content="The digital portfolio of Crisdaniel M. Inot — a BSIS student exploring software, systems, and technology.">
+  <meta name="description" content="The digital portfolio of Crisdaniel M. Inot, a BSIS student exploring software, systems, and technology.">
   <title>Crisdaniel M. Inot | Digital Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,9 +13,10 @@
 </head>
 <body>
   <div class="ambient" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
   <header class="site-header">
     <a class="brand" href="#home" aria-label="Crisdaniel Inot home">
-      <span class="brand-mark">✳</span><span>CRISDANIEL <b>INOT</b><small>DIGITAL PORTFOLIO</small></span>
+      <span class="brand-mark" aria-hidden="true">❋</span><span>CRISDANIEL <b>INOT</b><small>DIGITAL PORTFOLIO</small></span>
     </a>
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
     <nav class="nav" aria-label="Main navigation">
@@ -26,33 +27,32 @@
   <main>
     <section class="hero" id="home">
       <div class="hero-image" role="img" aria-label="Sunlight filtering through a green forest"></div>
-      <div class="hero-shade"></div>
-      <div class="hero-content">
+      <div class="hero-shade"></div><div class="forest-grain" aria-hidden="true"></div><div class="fireflies" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="hero-content" data-parallax="0.10">
         <p class="eyebrow"><span class="pulse"></span> PERSONAL PORTFOLIO · LEARNING IN PROGRESS</p>
-        <h1>Ideas grow.<br><em>Technology</em> takes root.</h1>
-        <p class="hero-copy">I'm <strong>Crisdaniel M. Inot</strong>, a Bachelor of Science in Information Systems student documenting my academic journey, skills, and projects in progress.</p>
-        <div class="hero-actions"><a class="button button-light" href="#projects">Explore my work <span>↓</span></a><a class="text-link" href="#about">Get to know me <span>↗</span></a></div>
+        <h1>A little about me.<br><em>A lot to explore.</em></h1>
+        <p class="hero-copy">I'm <strong>Crisdaniel M. Inot</strong>, a BSIS student who enjoys figuring things out, writing code, and turning class activities into working projects.</p>
+        <div class="hero-actions"><a class="button button-light magnetic" href="#projects">Explore my work <span>↓</span></a><a class="text-link" href="#about">Get to know me <span>↗</span></a></div>
       </div>
       <div class="hero-bottom"><span>TECHNOLOGY WITH PURPOSE</span><span>SCROLL TO EXPLORE ↓</span><span>01 / 05</span></div>
     </section>
 
     <section class="intro section" id="about">
-      <div class="section-kicker">01 — A LITTLE ABOUT ME</div>
-      <div class="intro-grid">
-        <div class="portrait-wrap"><img src="assets/portrait.jpg" alt="Portrait of Crisdaniel M. Inot"><div class="portrait-tag">CURIOUS BY NATURE<br><b>BUILDER BY CHOICE</b></div></div>
+      <div class="section-kicker">01 / A LITTLE ABOUT ME</div>
+      <div class="intro-grid intro-grid-clean">
         <div class="intro-text">
           <p class="eyebrow">HELLO, AND WELCOME</p>
           <h2>A digital space for<br><em>learning and creating.</em></h2>
-          <p>I'm pursuing a Bachelor of Science in Information Systems (BSIS) at Cebu Technological University. This portfolio is my personal space to document what I learn, the systems I build, and the ideas I want to explore.</p>
-          <p>Information Systems connects technology and business, but I am especially drawn to the technical side: logical problem-solving, understanding how code works, and designing systems that make everyday tasks easier.</p>
+          <p>I am taking Bachelor of Science in Information Systems (BSIS) at Cebu Technological University Main Campus (CTU Main Campus). I use this site to share the projects I work on, the lessons I pick up, and the ideas I want to try.</p>
+          <p>I enjoy the technical side of Information Systems, especially solving problems, understanding how code works, and building systems that can make everyday tasks easier.</p>
           <div class="quick-facts"><div><strong>BSIS</strong><span>FIELD OF STUDY</span></div><div><strong>CTU</strong><span>UNIVERSITY</span></div><div><strong>BUILD · LEARN</strong><span>MY APPROACH</span></div></div>
         </div>
       </div>
     </section>
 
     <section class="journey section" id="journey">
-      <div class="section-kicker">02 — THE JOURNEY</div>
-      <div class="section-heading"><p class="eyebrow">EVERY PROJECT STARTS SOMEWHERE</p><h2>Learning by <em>building.</em></h2><p class="muted">A growing collection of academic work, experiments, and practical programming exercises.</p></div>
+      <div class="section-kicker">02 / THE JOURNEY</div>
+      <div class="section-heading"><p class="eyebrow">EVERY PROJECT STARTS SOMEWHERE</p><h2>Learning by <em>building.</em></h2><p class="muted">Here are some of the things I have worked on while learning programming and system development.</p></div>
       <div class="timeline">
         <article><span class="timeline-dot"></span><div class="timeline-label">FOUNDATION</div><div><h3>Learning the fundamentals</h3><p>Developing a foundation in programming, computational thinking, and the logic behind how software works.</p></div></article>
         <article><span class="timeline-dot"></span><div class="timeline-label">APPLICATION</div><div><h3>Turning concepts into projects</h3><p>Applying classroom lessons through programs in C, Java, and Python, with an emphasis on clear logic and useful functionality.</p></div></article>
@@ -61,10 +61,10 @@
     </section>
 
     <section class="projects section" id="projects">
-      <div class="section-kicker">03 — SELECTED WORK</div>
-      <div class="section-heading projects-heading"><div><p class="eyebrow">MADE WITH CURIOSITY</p><h2>Projects & <em>experiments.</em></h2></div><p class="muted">A few projects from my learning journey. Each one represents a concept practiced and a skill developed.</p></div>
+      <div class="section-kicker">03 / SELECTED WORK</div>
+      <div class="section-heading projects-heading"><div><p class="eyebrow">MADE WITH CURIOSITY</p><h2>Projects & <em>experiments.</em></h2></div><p class="muted">These are a few projects from my classes and practice sessions. I keep improving them as I learn more.</p></div>
       <div class="project-grid">
-        <article class="project-card"><div class="project-visual solar"><span class="visual-number">01</span><span class="visual-icon">☼</span><span class="visual-caption">ENERGY · LOGIC · C</span></div><div class="project-body"><div class="project-meta"><span>C PROGRAMMING</span><span>01 / 03</span></div><h3>Solar Compatibility Tool</h3><p>An interactive C program that validates solar appliance compatibility — including LED bulbs, fans, refrigerators, and water pumps — with selected battery, panel, and inverter configurations.</p><a class="project-link" href="https://github.com/search?q=Solar+Compatibility+Tool&type=repositories" target="_blank" rel="noopener">Search project on GitHub <span>↗</span></a></div></article>
+        <article class="project-card"><div class="project-visual solar"><span class="visual-number">01</span><span class="visual-icon">☼</span><span class="visual-caption">ENERGY · LOGIC · C</span></div><div class="project-body"><div class="project-meta"><span>C PROGRAMMING</span><span>01 / 03</span></div><h3>Solar Compatibility Tool</h3><p>An interactive C program that checks whether solar appliances, including LED bulbs, fans, refrigerators, and water pumps, work with selected battery, panel, and inverter configurations.</p><a class="project-link" href="https://github.com/search?q=Solar+Compatibility+Tool&type=repositories" target="_blank" rel="noopener">Search project on GitHub <span>↗</span></a></div></article>
         <article class="project-card"><div class="project-visual gwa"><span class="visual-number">02</span><span class="visual-icon">∑</span><span class="visual-caption">ACADEMICS · CALCULATION · PYTHON</span></div><div class="project-body"><div class="project-meta"><span>PYTHON</span><span>02 / 03</span></div><h3>Student GWA Calculator</h3><p>A Python program that computes a student's GWA using the CTU BSIS curriculum. Users can view subjects by year and semester, enter grades, and get an automatically calculated unit-weighted average.</p><a class="project-link" href="https://github.com/search?q=Student+GWA+Calculator&type=repositories" target="_blank" rel="noopener">Search project on GitHub <span>↗</span></a></div></article>
         <article class="project-card"><div class="project-visual kiosk"><span class="visual-number">03</span><span class="visual-icon">▤</span><span class="visual-caption">ORDERING · CONSOLE · JAVA</span></div><div class="project-body"><div class="project-meta"><span>JAVA</span><span>03 / 03</span></div><h3>Simple Kiosk Ordering System</h3><p>A Java console program that simulates a self-service food kiosk. Customers can choose fries, pizza, or burgers, select size, flavor, and quantity, then receive a calculated total and receipt.</p><a class="project-link" href="https://github.com/search?q=Simple+Kiosk+Ordering+System&type=repositories" target="_blank" rel="noopener">Search project on GitHub <span>↗</span></a></div></article>
       </div>
@@ -72,17 +72,17 @@
     </section>
 
     <section class="interests section" id="interests">
-      <div class="section-kicker">04 — WHAT DRIVES ME</div>
+      <div class="section-kicker">04 / WHAT DRIVES ME</div>
       <div class="interest-layout"><div><p class="eyebrow">BEYOND THE CLASSROOM</p><h2>Curiosity is a<br><em>renewable resource.</em></h2><p class="muted">I enjoy exploring the connection between technology, systems, and the decisions people make.</p></div>
       <div class="interest-list"><article><span>01</span><div><h3>Logical problem-solving</h3><p>Breaking complex problems into smaller, understandable steps.</p></div><b>↗</b></article><article><span>02</span><div><h3>Software & system design</h3><p>Understanding how applications and systems work beneath the surface.</p></div><b>↗</b></article><article><span>03</span><div><h3>Financial literacy & fintech</h3><p>Exploring financial technology, data-driven investing, and how capital moves through markets.</p></div><b>↗</b></article></div></div>
     </section>
 
     <section class="contact section" id="contact">
-      <div class="contact-bg"></div><div class="section-kicker">05 — GET IN TOUCH</div>
-      <div class="contact-content"><p class="eyebrow">OPEN TO MEANINGFUL CONNECTIONS</p><h2>Have an idea?<br><em>Let's talk.</em></h2><p>Have a question about my projects, academics, or want to connect? Send me a message.</p><a class="button button-light" href="mailto:crisdanielinot@gmail.com" id="email-button">Email me <span>↗</span></a><p class="email-address">crisdanielinot@gmail.com</p></div>
+      <div class="contact-bg"></div><div class="section-kicker">05 / GET IN TOUCH</div>
+      <div class="contact-content"><p class="eyebrow">OPEN TO MEANINGFUL CONNECTIONS</p><h2>Have an idea?<br><em>Let's talk.</em></h2><p>Want to ask about a project, share an idea, or get in touch? Send me an email.</p><a class="button button-light" href="mailto:crisdanielinot@gmail.com" id="email-button">Email me <span>↗</span></a><p class="email-address">crisdanielinot@gmail.com</p></div>
     </section>
   </main>
-  <footer><a class="footer-brand" href="#home">✳ CRISDANIEL INOT</a><span>Designed with curiosity. Rooted in growth.</span><a href="#home">BACK TO TOP ↑</a><small>© <span id="year"></span> Crisdaniel M. Inot · Personal portfolio</small></footer>
+  <footer><a class="footer-brand" href="#home">✳ CRISDANIEL INOT</a><span>A personal record of what I learn and build.</span><a href="#home">BACK TO TOP ↑</a><small>© <span id="year"></span> Crisdaniel M. Inot. Personal portfolio</small></footer>
   <script src="script.js"></script>
 </body>
 </html>
